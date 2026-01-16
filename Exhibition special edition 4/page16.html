@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 16</title>
+    <style>
+      body {
+        background-color: #ebf5fb; /* Light blue background */
+        font-family: "Arial", sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 50px 20px;
+      }
+
+      .header h1 {
+        color: #00aeef; /* Bright blue color */
+        font-size: 2.5rem;
+        margin-bottom: 5px;
+      }
+
+      .main-title {
+        color: #333;
+        font-size: 2.8rem;
+        margin-top: 0;
+        font-weight: 800;
+      }
+
+      .sub-title {
+        color: #222;
+        font-size: 1.4rem;
+        margin-top: 30px;
+        margin-bottom: 50px;
+      }
+
+      /* Flexbox Grid */
+      .profile-grid {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap; /* Wraps cards on mobile screens */
+      }
+
+      .profile-card {
+        width: 180px;
+      }
+
+      /* Image Container with Blue Border */
+      .image-container {
+        border: 4px solid #00aeef;
+        border-radius: 12px;
+        border-bottom-left-radius: 40px; /* Matching the curved corner in the image */
+        overflow: hidden;
+        background-color: #fff;
+        height: 200px;
+        margin-bottom: 10px;
+      }
+
+      .image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .name {
+        font-weight: bold;
+        font-size: 1.1rem;
+        margin: 8px 0 2px;
+        color: #222;
+      }
+
+      .location {
+        font-size: 0.95rem;
+        color: #555;
+        margin: 0;
+      }
+
+      .profile-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        max-width: 1100px;
+        margin: 0 auto 50px auto;
+      }
+
+      .image-frame {
+        border: 4px solid #00aeef;
+        border-radius: 12px;
+        border-bottom-left-radius: 40px; /* Matching the curved corner in the image */
+        overflow: hidden;
+        background-color: #fff;
+        height: 200px;
+        margin-bottom: 10px;
+      }
+
+      .awardees-section,
+      .innovation-section,
+      .zonal-section {
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="awardees-section">
+      <div class="header">
+        <h1>4<sup>th</sup> Annual Robotics Exhibition</h1>
+        <h2 class="main-title">Awardees</h2>
+        <h3 class="sub-title">Outstanding Leaders</h3>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person1.jpg" alt="Patwari Pavan Kumar" />
+          </div>
+          <p class="name">Patwari Pavan Kumar</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person2.jpg" alt="Jilla Santhosh" />
+          </div>
+          <p class="name">Jilla Santhosh</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person3.jpg" alt="Talari Srikanth" />
+          </div>
+          <p class="name">Talari Srikanth</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person4.jpg" alt="Kune Pavani" />
+          </div>
+          <p class="name">Kune Pavani</p>
+          <p class="location">Hyderabad</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="innovation-section">
+      <div class="header">
+        <h3 class="sub-title">Top Innovation Educators</h3>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person5.jpg" alt="M. Praharsha" />
+          </div>
+          <p class="name">M. Praharsha</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person6.jpg" alt="K. Saketh Reddy" />
+          </div>
+          <p class="name">K. Saketh Reddy</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person7.jpg" alt="K. Varshith Reddy" />
+          </div>
+          <p class="name">K. Varshith Reddy</p>
+          <p class="location">Hyderabad</p>
+        </div>
+
+        <div class="profile-card">
+          <div class="image-container">
+            <img src="person8.jpg" alt="P. Shiva Sai" />
+          </div>
+          <p class="name">P. Shiva Sai</p>
+          <p class="location">Hyderabad</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="zonal-section">
+      <div class="header">
+        <h3 class="sub-title">Best Zonal Coordinators</h3>
+      </div>
+
+      <div class="profile-row">
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord1.jpg" alt="N. Narendra Kumar" />
+          </div>
+          <p class="name">N. Narendra Kumar</p>
+          <p class="location">Mahabubnagar</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord2.jpg" alt="D. Ajay" />
+          </div>
+          <p class="name">D. Ajay</p>
+          <p class="location">Nalgonda</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord3.jpg" alt="S. Vinay Reddy" />
+          </div>
+          <p class="name">S. Vinay Reddy</p>
+          <p class="location">Suryapet</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord4.jpg" alt="Purnachandra Rao" />
+          </div>
+          <p class="name">Purnachandra Rao</p>
+          <p class="location">Khammam</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord5.jpg" alt="S. Mallikarjun" />
+          </div>
+          <p class="name">S. Mallikarjun</p>
+          <p class="location">Kamareddy</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord6.jpg" alt="P. Krishna Teja" />
+          </div>
+          <p class="name">P. Krishna Teja</p>
+          <p class="location">Hanumakonda</p>
+        </div>
+        <div class="profile-card">
+          <div class="image-frame">
+            <img src="coord7.jpg" alt="T. Swetha" />
+          </div>
+          <p class="name">T. Swetha</p>
+          <p class="location">Karimnagar</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

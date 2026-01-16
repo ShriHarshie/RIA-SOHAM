@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 2</title>
+    <style>
+      :root {
+        --blue-primary: #00aeef;
+        --text-gray: #555;
+      }
+
+      body {
+        font-family: "Arial", sans-serif;
+        margin: 0;
+        background-color: white;
+      }
+
+      h1 {
+        color: var(--blue-primary);
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+      .about-section p {
+        margin-bottom: 20px;
+        font-size: 17px;
+        padding: 0px 50px;
+      }
+      .mission-section p {
+        margin-bottom: 20px;
+        font-size: 17px;
+        padding: 0px 110px;
+      }
+      .program-module-section p {
+        margin-bottom: 20px;
+        font-size: 17px;
+        padding: 0px 50px;
+      }
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-bottom: 50px;
+        padding: 0px 30px;
+      }
+
+      .grid-item {
+        display: flex;
+        align-items: stretch;
+        border: 2px solid var(--blue-primary);
+      }
+
+      .number {
+        background-color: var(--blue-primary);
+        color: white;
+        font-weight: bold;
+        font-size: 1.5rem;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        min-width: 40px;
+        justify-content: center;
+      }
+
+      .text {
+        padding: 10px 15px;
+        font-size: 0.95rem;
+        color: var(--text-gray);
+        display: flex;
+        align-items: center;
+      }
+      .image-gallery {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-bottom: 0px;
+        flex-wrap: wrap;
+      }
+
+      .image-card {
+        flex: 1;
+        min-width: 250px;
+        border: 1px solid black; /* Visible white border */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+        transition: transform 0.3s ease;
+      }
+      .image-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="about-section">
+      <h1>About RiA</h1>
+      <p>
+        Robotics in Academics is a unique hands-on robotics training program
+        initiated by Soham Academy of Human Excellence. It aims to bring
+        cutting-edge technology to the doorstep of underprivileged schools.
+      </p>
+      <p>
+        This initiative delivers hands-on robotics education to government
+        schools with the support of colleges. Robotics in Academics is
+        Telangana's largest robotics education program in government schools,
+        implemented in 391 schools and has trained 61,585+ students across 26
+        districts in major cities of India. We have a pool of 3,108+ trainers
+        from various colleges.
+      </p>
+      <p>
+        The program introduces students to 21+ new concepts related to robotics
+        and STEM education, equipping them with practical skills and inspiring
+        innovation.
+      </p>
+    </div>
+    <div class="mission-section">
+      <h1>Our Mission</h1>
+      <p>
+        Promote innovation and develop a sustained scientific temperament among
+        students
+      </p>
+    </div>
+    <div class="program-module-section">
+      <h1>Our Program Module</h1>
+      <p>
+        Our program follows a collaborative, hands-on learning model, where
+        trained educators guide school students through structured robotics and
+        STEM activities, fostering innovation and problem-solving skills.
+      </p>
+    </div>
+    <div class="grid-container">
+      <div class="grid-item">
+        <div class="number">1</div>
+        <div class="text">
+          Students complete 21 activities in a day-long workshop.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">6</div>
+        <div class="text">
+          Club members join our special virtual 1 6 sessions with all other
+          schools.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">2</div>
+        <div class="text">Students will be provided with curriculum books.</div>
+      </div>
+      <div class="grid-item">
+        <div class="number">7</div>
+        <div class="text">
+          Clubs are expected to complete 7 levels of challenges during the
+          academic year.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">3</div>
+        <div class="text">
+          All the participants will be given course completion certificates.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">8</div>
+        <div class="text">
+          Our Innovation coaches will visit the schools to conduct innovation
+          melas for half a day each.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">4</div>
+        <div class="text">Robotics Club is formed in the school.</div>
+      </div>
+      <div class="grid-item">
+        <div class="number">9</div>
+        <div class="text">
+          The school participates in the regional 9 and annual robotics
+          exhibition.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">5</div>
+        <div class="text">
+          The school gets full-fledged robotics innovation kits.
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="number">10</div>
+        <div class="text">
+          With support from our CSR partners, 10 the program continues year ater
+          year.
+        </div>
+      </div>
+    </div>
+    <footer class="image-gallery">
+      <div class="image-card">
+        <img src="students_working_1.jpg" alt="Students working on robotics" />
+      </div>
+      <div class="image-card">
+        <img src="students_working_2.jpg" alt="Students collaborating" />
+      </div>
+      <div class="image-card">
+        <img src="students_working_3.jpg" alt="Group of students" />
+      </div>
+    </footer>
+  </body>
+</html>

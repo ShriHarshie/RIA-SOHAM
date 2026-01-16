@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics Innovation Poster</title>
+    <style>
+        :root {
+            --bg-dark: #1a2a3a;
+            --text-blue: #00adef;
+            --bronze: #cd7f32;
+            --silver: #c0c0c0;
+            --gold: #ffd700;
+            --platinum: #e5e4e2;
+            --diamond: #b9f2ff;
+            --masters: #00d2ff;
+            --grand-masters: #ff8c00;
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .poster-container {
+            max-width: 900px;
+            width: 100%;
+            background-color: var(--bg-dark);
+            padding: 40px;
+        }
+
+        /* --- Innovation Challenges Section --- */
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h1 {
+            color: var(--text-blue);
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: 5px auto;
+            line-height: 1.4;
+            opacity: 0.9;
+        }
+
+        .challenges-content {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .rewards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            flex: 1.5;
+        }
+
+        .reward-item {
+            text-align: center;
+        }
+
+        .medal-icon {
+            font-size: 35px;
+            margin-bottom: 5px;
+        }
+
+        .tier-name {
+            font-weight: bold;
+            font-size: 14px;
+            margin: 2px 0;
+        }
+
+        .tier-count {
+            font-size: 22px;
+            font-weight: 900;
+        }
+
+        /* Specific Tier Colors */
+        .bronze { color: var(--bronze); }
+        .silver { color: var(--silver); }
+        .gold { color: var(--gold); }
+        .platinum { color: var(--platinum); }
+        .diamond { color: var(--diamond); }
+        .masters { color: var(--masters); }
+        .grand-masters { color: var(--grand-masters); }
+
+        .reward-item.full-width {
+            grid-column: span 4;
+            margin-top: 10px;
+        }
+
+        .diagram-space {
+            flex: 1;
+            min-height: 300px;
+            border: 2px dashed rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.4);
+            font-style: italic;
+        }
+
+        /* --- Innovation Melas Section --- */
+        .melas-stats-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+        }
+
+        .year-block {
+            flex: 1;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .year-block:last-child {
+            border-right: none;
+        }
+
+        .year-tag {
+            background-color: var(--text-blue);
+            color: white;
+            padding: 4px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .stat-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .stat-card .icon-bg {
+            background: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 8px;
+            font-size: 20px;
+        }
+
+        .stat-card .val {
+            color: var(--text-blue);
+            font-size: 18px;
+            font-weight: 800;
+            display: block;
+        }
+
+        .stat-card .lab {
+            font-size: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- Image Gallery --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .gallery-img {
+            aspect-ratio: 16 / 10;
+            background-color: #2a3a4a;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .gallery-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<div class="poster-container">
+    
+    <header class="section-header">
+        <h1>Innovation Challenges</h1>
+        <p>After the workshop, the school will be provided an opportunity to participate in a sequential set of seven robotics challenges.</p>
+        <p>Here are the number of schools that completed their challenges.</p>
+    </header>
+
+    <div class="challenges-content">
+        <div class="rewards-grid">
+            <div class="reward-item bronze">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Bronze</p>
+                <p class="tier-count">353</p>
+            </div>
+            <div class="reward-item silver">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Silver</p>
+                <p class="tier-count">318</p>
+            </div>
+            <div class="reward-item gold">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Gold</p>
+                <p class="tier-count">246</p>
+            </div>
+            <div class="reward-item platinum">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Platinum</p>
+                <p class="tier-count">156</p>
+            </div>
+            <div class="reward-item diamond">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Diamond</p>
+                <p class="tier-count">100</p>
+            </div>
+            <div class="reward-item masters">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Masters</p>
+                <p class="tier-count">85</p>
+            </div>
+            <div class="reward-item grand-masters full-width">
+                <div class="medal-icon">🏅</div>
+                <p class="tier-name">Grand Masters</p>
+                <p class="tier-count">65</p>
+            </div>
+        </div>
+
+        <div class="diagram-space">
+            [ Lightbulb Diagram Space ]
+        </div>
+    </div>
+
+    <header class="section-header">
+        <h1>Innovation Melas</h1>
+        <p>Innovation Melas, started in 2023, help children in completing their innovation challenges. Children complete their robotics models that attempt to solve real-life problems.</p>
+    </header>
+
+    <div class="melas-stats-row">
+        <div class="year-block">
+            <div class="year-tag">2022-23</div>
+            <div class="stat-group">
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">103</span>
+                    <span class="lab">Interactions</span>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">206</span>
+                    <span class="lab">Projects</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="year-block">
+            <div class="year-tag">2023-24</div>
+            <div class="stat-group">
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">239</span>
+                    <span class="lab">Interactions</span>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">665</span>
+                    <span class="lab">Projects</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="year-block">
+            <div class="year-tag">2024-25</div>
+            <div class="stat-group">
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">871</span>
+                    <span class="lab">Interactions</span>
+                </div>
+                <div class="stat-card">
+                    <div class="icon-bg"></div>
+                    <span class="val">3855</span>
+                    <span class="lab">Projects</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gallery">
+        <div class="gallery-img"></div>
+        <div class="gallery-img"></div>
+        <div class="gallery-img"></div>
+        <div class="gallery-img"></div>
+        <div class="gallery-img"></div>
+        <div class="gallery-img"></div>
+    </div>
+
+</div>
+
+</body>
+</html>

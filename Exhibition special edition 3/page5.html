@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page5</title>
+    <style>
+      :root {
+        --blue-primary: #00aeef;
+        --text-gray: #555;
+      }
+      body{
+        background-color: white;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+      }
+      .hero-image {
+        height: 450px;
+        margin: 0;
+        background-image: url("https://i.pinimg.com/1200x/e5/5a/82/e55a82474c3627b4b4844f3c2f1989a2.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+        padding: 0px 30px;
+      }
+      h1 {
+        color: var(--blue-primary);
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+
+      .melas{
+        padding: 0px 30px;
+      }
+
+      .images-grid{
+        padding: 0px 30px;
+        padding-bottom: 40px;
+      }
+
+      .stats-container {
+        display: flex;
+        justify-content: center;
+        gap: 100px;
+        padding: 50px;
+      }
+
+      .year-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px 20px;
+      }
+
+      .year-label {
+        background-color: #0091d5; 
+        color: white;
+        padding: 5px 40px;
+        font-weight: bold;
+        font-size: 24px;
+        margin-bottom: 30px;
+      }
+
+      .stats-row {
+        display: flex;
+        gap: 40px;
+      }
+
+      .stat-item {
+        text-align: center;
+      }
+
+      .icon-box {
+        background-color: #0b1320;
+        width: 80px;
+        height: 80px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 40px;
+        margin-bottom: 15px;
+      }
+
+      .number {
+        color: #0091d5;
+        font-size: 32px;
+        font-weight: bold;
+      }
+
+      .label {
+        color: #333;
+        font-size: 18px;
+      }
+
+      .row1,
+      .row2 {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #fff;
+        padding: 20px;
+        gap: 20px;
+        border: 1px solid #ddd;
+      }
+
+      .partners {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, auto);
+        gap: 10px;
+        max-width: 1000px;
+        width: 100%;
+      }
+      .footer-bar {
+            width: 100%;
+            height: 60px;
+            background-color: #00aeef; 
+            margin-top: auto;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="hero-image"></div>
+    <div class="melas">
+      <header>
+        <div class="header-text">
+          <h1>Innovation Melas</h1>
+          <p style="font-size: 18px">
+            Innovation Melas, started in 2023, help children in completing their
+            innovation challenges. Children complete their robotics models that
+            attempt to solve real-life problems.
+          </p>
+        </div>
+      </header>
+      <div class="stats-container">
+        <div class="year-group">
+          <div class="year-label">2023</div>
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="icon-box"><i class="fas fa-school"></i></div>
+              <div class="number">103</div>
+              <div class="label">Interactions</div>
+            </div>
+            <div class="stat-item">
+              <div class="icon-box"><i class="fas fa-microchip"></i></div>
+              <div class="number">206</div>
+              <div class="label">Projects</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="year-group">
+          <div class="year-label">2024</div>
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="icon-box"><i class="fas fa-school"></i></div>
+              <div class="number">239</div>
+              <div class="label">Interactions</div>
+            </div>
+            <div class="stat-item">
+              <div class="icon-box"><i class="fas fa-microchip"></i></div>
+              <div class="number">665</div>
+              <div class="label">Projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="images-grid">
+      <div class="cpartners">
+        <div class="row1">
+          <div class="img1">
+            <img src="" alt="student1" />
+          </div>
+          <div class="img2">
+            <img src="" alt="student2" />
+          </div>
+          <div class="img3">
+            <img src="" alt="student3" />
+          </div>
+        </div>
+
+        <div class="row2">
+          <div class="img4">
+            <img src="" alt="student4" />
+          </div>
+          <div class="img5">
+            <img src="" alt="student5" />
+          </div>
+          <div class="img6">
+            <img src="" alt="student6" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"></div>
+  </body>
+</html>

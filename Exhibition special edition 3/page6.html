@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>District Wise Schools Data Dashboard</title>
+    <style>
+        :root {
+            --bg-blue: #e8f4f8;
+            --orange-text: #f7941d;
+            --green-text: #39b54a;
+            --header-blue: #00aeef;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-blue);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .canvas {
+            max-width: 900px;
+            background-color: var(--bg-blue);
+            padding: 20px;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            color: var(--header-blue);
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        
+        .top-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .map-area {
+            width: 450px;
+            height: 400px;
+            position: relative;
+            
+        }
+
+        .state-map-placeholder {
+            width: 100%;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #888;
+        }
+
+        
+        .legend-container {
+            position: absolute;
+            left: 280px;
+            top: 320px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .color-box {
+            width: 15px;
+            height: 15px;
+            margin-right: 8px;
+        }
+        .orange-bg { background-color: var(--orange-text); }
+        .green-bg { background-color: var(--green-text); }
+
+       
+        .side-districts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            width: 350px;
+            margin-top: 20px;
+        }
+
+        
+        .bottom-districts-row1 {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .bottom-districts-row2 {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 30px;
+            width: 100%;
+        }
+
+        
+        .district-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        
+        .symbol-space {
+            width: 70px;
+            height: 60px;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+            background: transparent; 
+        }
+
+        .orange-text { color: var(--orange-text); }
+        .green-text { color: var(--green-text); }
+
+        .district-info {
+            font-size: 15px;
+            font-weight: bold;
+            line-height: 1.2;
+            color: #333;
+        }
+
+        .footer-banner {
+            margin-top: 50px;
+            width: 100%;
+            height: 250px;
+            border-top: 10px solid var(--header-blue);
+            background: #ccc url('footer-photo.jpg') no-repeat center;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body>
+
+<div class="canvas">
+    <h1>District Wise Schools Data</h1>
+
+    <div class="top-section">
+        <div class="map-area">
+            <div class="state-map-placeholder">
+                [Insert Main State Map Symbol Here]
+            </div>
+            
+            <div class="legend-container">
+                <div class="legend-item">
+                    <div class="color-box orange-bg"></div>
+                    <span>Less than 10 Schools</span>
+                </div>
+                <div class="legend-item">
+                    <div class="color-box green-bg"></div>
+                    <span>More than 10 Schools</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-districts">
+            <div class="district-box">
+                <div class="symbol-space orange-text">1</div>
+                <div class="district-info">Medak,<br>TS</div>
+            </div>
+            <div class="district-box">
+                <div class="symbol-space orange-text">2</div>
+                <div class="district-info">Eluru,<br>AP</div>
+            </div>
+            <div class="district-box">
+                <div class="symbol-space orange-text">2</div>
+                <div class="district-info">Sanga Reddy,<br>TS</div>
+            </div>
+            <div class="district-box">
+                <div class="symbol-space orange-text">3</div>
+                <div class="district-info">Nagar Kurnool,<br>TS</div>
+            </div>
+            <div class="district-box">
+                <div class="symbol-space orange-text">4</div>
+                <div class="district-info">Kamareddy,<br>TS</div>
+            </div>
+            <div class="district-box">
+                <div class="symbol-space orange-text">5</div>
+                <div class="district-info">Nalgonda,<br>TS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-districts-row1">
+        <div class="district-box">
+            <div class="symbol-space green-text">11</div>
+            <div class="district-info">YDD - Bhongir,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">12</div>
+            <div class="district-info">Suryapet,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">12</div>
+            <div class="district-info">Siddipet,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">12</div>
+            <div class="district-info">Karimnagar,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">15</div>
+            <div class="district-info">Khammam,<br>TS</div>
+        </div>
+    </div>
+
+    <div class="bottom-districts-row2">
+        <div class="district-box">
+            <div class="symbol-space green-text">16</div>
+            <div class="district-info">Ranga Reddy,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">21</div>
+            <div class="district-info">Mahabubnagar,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">46</div>
+            <div class="district-info">Medchal-Malkajgiri,<br>TS</div>
+        </div>
+        <div class="district-box">
+            <div class="symbol-space green-text">55</div>
+            <div class="district-info">Hyderabad,<br>TS</div>
+        </div>
+    </div>
+
+    <div class="footer-banner"></div>
+</div>
+
+</body>
+</html>

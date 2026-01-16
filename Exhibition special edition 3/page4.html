@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 4 - Robotics Infographic</title>
+    <style>
+      :root {
+        --blue-primary: #00aeef;
+        --text-gray: #555;
+        --dark-bg: #003b4b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: "Arial", sans-serif;
+        overflow: hidden; 
+      }
+
+      .page4 {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+
+      .work {
+        flex: 1.5; 
+        background-color: white;
+        padding: 20px 40px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header h1 {
+        color: var(--blue-primary);
+        font-size: 2.2rem;
+        margin: 0;
+        text-transform: uppercase;
+      }
+
+      .header-text p {
+        color: var(--text-gray);
+        margin: 5px 0 20px 0;
+      }
+
+      .bar-visualization-area {
+        flex-grow: 1;
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-end;
+        padding-bottom: 40px;
+        border: 1px dashed #ccc; 
+      }
+
+      .summary-area {
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        border-top: 1px solid #eee;
+      }
+
+      .innovation {
+        flex: 1; 
+        background-color: var(--dark-bg);
+        padding: 20px 40px;
+        display: flex;
+        color: white;
+      }
+
+      .innovation-content {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .stats-column {
+        flex: 1;
+      }
+
+      .innovation h1 {
+        color: var(--blue-primary);
+        font-size: 2rem;
+        margin: 0;
+      }
+
+      .lightbulb-visualization-area {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px dashed rgba(255,255,255,0.2);
+      }
+
+      .footer-bar {
+        width: 100%;
+        height: 40px;
+        background-color: var(--blue-primary);
+        flex-shrink: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page4">
+      
+      <div class="work">
+        <header>
+          <div class="header-text">
+            <h1>OUR WORK SO FAR</h1>
+            <p>Students who have benefited so far from the program.</p>
+          </div>
+        </header>
+
+        <div class="bar-visualization-area">
+            <p style="color: #ccc;">[ Vertical 3D Bar Charts Placement ]</p>
+        </div>
+
+        <div class="summary-area">
+             <div style="width: 300px; height: 60px; border: 1px solid #ddd;">[ Horizontal Bars ]</div>
+             <div style="font-weight: bold; text-align: center;">TOTAL<br>217 SCHOOLS</div>
+        </div>
+      </div>
+
+      <div class="innovation">
+        <div class="innovation-content">
+            <div class="stats-column">
+                <header>
+                    <div class="header-text">
+                        <h1>Innovation Challenges</h1>
+                        <p style="color: white;">Schools that completed their challenges</p>
+                    </div>
+                </header>
+                <div style="margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                    <div style="height: 30px; border: 1px solid rgba(255,255,255,0.1);">Bronze Stat</div>
+                    <div style="height: 30px; border: 1px solid rgba(255,255,255,0.1);">Silver Stat</div>
+                    <div style="height: 30px; border: 1px solid rgba(255,255,255,0.1);">Gold Stat</div>
+                    <div style="height: 30px; border: 1px solid rgba(255,255,255,0.1);">Platinum Stat</div>
+                </div>
+            </div>
+
+            <div class="lightbulb-visualization-area">
+                <p style="color: rgba(255,255,255,0.3);">[ Tiered Lightbulb Graphic ]</p>
+            </div>
+        </div>
+      </div>
+
+      <div class="footer-bar"></div>
+    </div>
+  </body>
+</html>

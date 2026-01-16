@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page13</title>
+    <style>
+      :root {
+        --bg-light-blue: #e3f2fd;
+        --header-blue: #00a8e8;
+        --footer-blue: #0091ea;
+        --text-gray: #333;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-light-blue);
+        color: var(--text-gray);
+        margin: 0;
+        padding: 0px 40px;
+        line-height: 1.5;
+      }
+
+      .page-container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: var(--bg-light-blue);
+      }
+
+      section {
+        margin-bottom: 40px;
+      }
+
+      h1 {
+        color: var(--header-blue);
+        font-size: 28px;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+
+      .wrap-container {
+        overflow: hidden; 
+        margin-bottom: 20px;
+      }
+
+      .floated-img {
+        float: right;
+        width: 320px;
+        margin-left: 20px;
+        margin-bottom: 10px;
+        border-radius: 4px;
+      }
+
+      p {
+        font-size: 14px;
+        text-align: justify;
+        margin-bottom: 15px;
+      }
+
+      .image-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .image-gallery-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .gallery-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+
+      p{
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-container">
+      <section>
+        <h1>First Tech Challenge</h1>
+        <div class="wrap-container">
+          <img
+            src="https://via.placeholder.com/320x200"
+            alt="Goa Robotics Festival"
+            class="floated-img"
+          />
+          <p>
+            In January 2024, Soham Academy participated in the First Tech
+            Challenge as part of the Goa International Robotics Festival. Ours
+            is the only team that is represented by the students of government
+            schools. There were only two teams from Telangana and we are proud
+            to be one of them.
+          </p>
+          <p>
+            This participation enabled our students to collaborate with robotics
+            teams in the cities of Houston and Cincinnati, USA led by Srividya
+            Komaragiri and Arnav Komaragiri respectively. It was heartening to
+            see our students demonstrate their FTC bot in several government
+            schools and engineering colleges.
+          </p>
+        </div>
+
+        <div class="image-gallery">
+          <img
+            src="https://via.placeholder.com/300x200"
+            class="gallery-img"
+            alt="Student team"
+          />
+          <img
+            src="https://via.placeholder.com/300x200"
+            class="gallery-img"
+            alt="Exhibition booth"
+          />
+          <img
+            src="https://via.placeholder.com/300x200"
+            class="gallery-img"
+            alt="Working on bot"
+          />
+        </div>
+      </section>
+
+      <section>
+        <h1>Robotics Hackathons</h1>
+        <p>
+          In another first, 15 boys and 15 girls from 7th and 8th grades from 10
+          government schools of Hyderabad, Siddipet, Mahabubnagar and
+          Yadadri-Bhuvanagiri districts participated in a two-day hackathon at
+          Synchrony. They were required to demonstrate at least 3 functions and
+          each function must use a combination of one or more sensors, displays,
+          motors and other electronic components.
+        </p>
+        <p>
+          The students made extensive use of 3D printed components, glue guns,
+          acrylic sheets and foamboards. They also took detailed engineering
+          notes and developed wonderful innovation models. This hackathon,
+          initiated by Synchrony, opened a new door for promoting innovation in
+          schools.
+        </p>
+
+        <div class="image-gallery-2">
+          <img
+            src="https://via.placeholder.com/450x300"
+            class="gallery-img"
+            alt="Project demo"
+          />
+          <img
+            src="https://via.placeholder.com/450x300"
+            class="gallery-img"
+            alt="Team discussion"
+          />
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

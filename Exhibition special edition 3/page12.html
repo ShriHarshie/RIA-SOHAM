@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg-color: #0a1128;
+            --heading-blue: #00a8e8;
+            --text-white: #ffffff;
+            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-white);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 10px;
+        }
+
+       
+        .district-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px 60px;
+        }
+
+        .district-card h2 {
+            color: var(--heading-blue);
+            font-size: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .district-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .district-card li {
+            font-size: 16px;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .district-card li::before {
+            content: "•";
+            margin-right: 8px;
+            color: var(--text-white);
+        }
+
+        .bottom-image-container {
+            grid-column: 2; 
+            margin-top: -10px;
+            z-index: -1;
+        }
+
+        .student-photo {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 4px;
+            mask-image: linear-gradient(to top, rgba(0,0,0,1) 70%, rgba(0,0,0,0));
+            -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 80%, rgba(0,0,0,0));
+        }
+    </style>
+    <title>Page12</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Supported Schools and Colleges</h1>
+
+    <div class="district-grid">
+        <div class="district-card">
+            <h2>1. Hyderabad</h2>
+            <ul>
+                <li>Government High Schools – 41</li>
+                <li>Telangana State Residential Schools – 2</li>
+                <li>Tribal Welfare Ashram Schools – 2</li>
+                <li>Aided & Budget Schools – 7</li>
+                <li>Government Polytechnics – 3</li>
+                <li>Collaborating Institutions – 3</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>7. Karimnagar</h2>
+            <ul>
+                <li>Government High Schools – 5</li>
+                <li>Zilla Parishad High Schools – 5</li>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 2</li>
+                <li>Collaborating Institutions – 2</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>2. Medchal-Malkajgiri</h2>
+            <ul>
+                <li>Zilla Parishad High Schools – 41</li>
+                <li>Government High Schools – 3</li>
+                <li>Upper Primary Schools – 1</li>
+                <li>Aided & Budget Schools – 1</li>
+                <li>Collaborating Institutions – 3</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>8. Yadadri – Bhuvanagiri</h2>
+            <ul>
+                <li>Government High Schools – 2</li>
+                <li>Zilla Parishad High Schools – 6</li>
+                <li>Telangana State Residential Schools – 1</li>
+                <li>Telangana State Model Schools – 2</li>
+                <li>Collaborating Institutions – 1</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>3. Mahabubnagar</h2>
+            <ul>
+                <li>Government High Schools – 4</li>
+                <li>Zilla Parishad High Schools – 14</li>
+                <li>Telangana State Model Schools – 1</li>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 2</li>
+                <li>Collaborating Institutions – 2</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>9. Suryapet</h2>
+            <ul>
+                <li>Government High Schools – 4</li>
+                <li>Zilla Parishad High Schools – 6</li>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 1</li>
+                <li>Mandal Parishad Upper Primary Schools – 1</li>
+                <li>Collaborating Institutions – 1</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>4. Ranga Reddy</h2>
+            <ul>
+                <li>Zilla Parishad High Schools – 16</li>
+                <li>Collaborating Institutions – 1</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>10. Nalgonda</h2>
+            <ul>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 3</li>
+                <li>Telangana State Model Schools – 1</li>
+                <li>Government High Schools – 1</li>
+                <li>Collaborating Institutions – 1</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>5. Khammam</h2>
+            <ul>
+                <li>Government High Schools – 7</li>
+                <li>Zilla Parishad High Schools – 4</li>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 1</li>
+                <li>Tribal Welfare Ashram Schools – 1</li>
+                <li>Telangana State Welfare Residential Schools – 1</li>
+                <li>MJP BC Welfare Residential School – 1</li>
+                <li>Collaborating Institutions – 2</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>11. Other Districts</h2>
+            <ul>
+                <li>Zilla Parishad High Schools – 7</li>
+                <li>Government High Schools – 2</li>
+                <li>Telangana State Residential Schools – 1</li>
+                <li>Aided & Budget Schools – 2</li>
+            </ul>
+        </div>
+
+        <div class="district-card">
+            <h2>6. Siddipet</h2>
+            <ul>
+                <li>Government High Schools – 4</li>
+                <li>Zilla Parishad High Schools – 4</li>
+                <li>Kasturba Gandhi Balikala Vidyalayam – 3</li>
+                <li>Telangana State Residential Schools – 1</li>
+                <li>Collaborating Institutions – 1</li>
+                
+            </ul>
+        </div>
+
+        <div class="bottom-image-container">
+                <img src="https://i.pinimg.com/1200x/0a/d1/b4/0ad1b4a6d57840ab5fb25fad144abb7d.jpg" alt="Students" class="student-photo">
+    </div>
+    </div>
+    
+</div>
+
+</body>
+</html>

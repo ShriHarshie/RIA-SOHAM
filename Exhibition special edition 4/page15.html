@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 15</title>
+    <style>
+      body {
+        background-color: #f0f7ff; /* Light blue background from source */
+        font-family: "Segoe UI", Arial, sans-serif;
+        padding: 40px;
+        margin: 0;
+      }
+
+      .gallery-container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .row {
+        display: grid;
+        gap: 40px;
+        margin-bottom: 40px;
+      }
+
+      /* Layout Variations */
+      .row-2-cols {
+        grid-template-columns: 1.2fr 1fr;
+      }
+      .row-3-cols {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .single-col {
+        width: 30%;
+      }
+      .span-2 {
+        grid-column: span 2;
+      }
+
+      /* Labels styling from image */
+      .label-primary {
+        background-color: #2c3e6b; /* Dark navy blue label */
+        color: white;
+        display: inline-block;
+        padding: 5px 15px;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0 0 10px 0;
+        border-radius: 2px;
+        width: 200px;
+        height: 20px;
+        text-align: center;
+      }
+
+      .label-secondary {
+        background-color: #2c3e6b;
+        color: white;
+        font-size: 11px;
+        padding: 3px 10px;
+        position: absolute;
+        border-radius: 2px;
+      }
+
+      /* Specific sub-label positioning */
+      .image-box {
+        position: relative;
+        border: 2px solid #00adef; /* Cyan/Light blue border */
+        background: white;
+        line-height: 0;
+        width: 200px;
+        height: 200px;
+      }
+
+      .image-box img {
+        width: 100%;
+        height: auto;
+      }
+
+      .sub-label-trex {
+        bottom: -12px;
+        right: 20%;
+      }
+      .sub-label-table {
+        bottom: -12px;
+        right: 5%;
+      }
+
+      /* Container for multiple images in one section */
+      .flex-images {
+        display: flex;
+        gap: 15px;
+      }
+
+      .flex-images .image-box {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="gallery-container">
+      <div class="row row-2-cols">
+        <div class="project-item">
+          <h2 class="label-primary">Archaeological Model</h2>
+          <div class="image-box">
+            <img src="trex.jpg" alt="T-REX Skeleton" />
+            <div class="label-secondary sub-label-trex">T-REX Skeleton</div>
+          </div>
+        </div>
+        <div class="project-item">
+          <h2 class="label-primary">Tensegrity Structure</h2>
+          <div class="image-box">
+            <img src="tensegrity.jpg" alt="Floating Table" />
+            <div class="label-secondary sub-label-table">Floating Table</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row row-3-cols">
+        <div class="project-item">
+          <h2 class="label-primary">Planetary Gear</h2>
+          <div class="image-box">
+            <img src="gear.jpg" alt="Planetary Gear" />
+          </div>
+        </div>
+        <div class="project-item">
+          <h2 class="label-primary">3D Hologram</h2>
+          <div class="image-box">
+            <img src="hologram.jpg" alt="3D Hologram" />
+          </div>
+        </div>
+        <div class="project-item">
+          <h2 class="label-primary">Wall Sculpture</h2>
+          <div class="image-box">
+            <img src="lion.jpg" alt="Wall Sculpture" />
+          </div>
+        </div>
+      </div>
+
+      <div class="row row-3-cols">
+        <div class="project-item">
+          <h2 class="label-primary">Non Circular Gears</h2>
+          <div class="image-box">
+            <img src="non-circular.jpg" alt="Non Circular Gears" />
+          </div>
+        </div>
+        <div class="project-item span-2">
+          <h2 class="label-primary">3D Printing Modular Design</h2>
+          <div class="flex-images">
+            <div class="image-box">
+              <img src="modular1.jpg" alt="Modular Design 1" />
+            </div>
+            <div class="image-box">
+              <img src="modular2.jpg" alt="Modular Design 2" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="project-item single-col">
+          <h2 class="label-primary">Mechanical Orrery</h2>
+          <div class="image-box">
+            <img src="orrery.jpg" alt="Mechanical Orrery" />
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

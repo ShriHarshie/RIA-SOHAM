@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 2 - Photo Gallery</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      .page2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background-color: #162453;
+      }
+
+      .page2 .gallery1 {
+        padding: 50px 50px;
+      }
+
+      .page2 .yellow {
+        background-color: yellow;
+        height: 20px;
+      }
+
+      .gallery1 {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 10px;
+        padding: 5px;
+      }
+
+      .grid-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .item-1 {
+        grid-column: span 6;
+      }
+
+      .item-2,
+      .item-3,
+      .item-4 {
+        grid-column: span 2;
+      }
+
+      .item-5,
+      .item-6 {
+        grid-column: span 3;
+      }
+
+      .item-7,
+      .item-8 {
+        grid-column: span 3;
+      }
+
+      .item-9 {
+        grid-column: span 6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page2">
+      <div class="gallery1">
+        <div class="grid-item item-1">
+          <img src="" alt="Large Group Photo" />
+        </div>
+
+        <div class="grid-item item-2">
+          <img src="students_working_1.jpg" alt="Students working" />
+        </div>
+        <div class="grid-item item-3">
+          <img src="students_working_2.jpg" alt="Girls in blue uniforms" />
+        </div>
+        <div class="grid-item item-4">
+          <img src="students_working_3.jpg" alt="Students in brown uniforms" />
+        </div>
+
+        <div class="grid-item item-5">
+          <img src="award_ceremony.jpg" alt="Award ceremony" />
+        </div>
+        <div class="grid-item item-6">
+          <img src="large_group_standing.jpg" alt="Group standing outdoors" />
+        </div>
+
+        <div class="grid-item item-7">
+          <img src="close_up_girls.jpg" alt="Close up of students" />
+        </div>
+        <div class="grid-item item-8">
+          <img src="close_up_boys.jpg" alt="Close up of boys working" />
+        </div>
+
+        <div class="grid-item item-9">
+          <img src="group_bottom.jpg" alt="Bottom group photo" />
+        </div>
+      </div>
+      <div class="yellow"></div>
+    </div>
+  </body>
+</html>

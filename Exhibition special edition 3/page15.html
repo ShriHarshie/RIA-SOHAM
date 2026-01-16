@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page15</title>
+    <style>
+      
+      .gallery-page {
+        background-color: #1d5b8c; 
+        width: 100%;
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      
+      .photo-grid-container {
+        padding: 40px 20px;
+        max-width: 1000px;
+        flex-grow: 0;
+        overflow-y: visible;
+        margin: 0 auto;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 15px;
+      }
+
+      .grid-item img {
+        width: 100%;
+        height: 150px; 
+        object-fit: cover;
+        border: 3px solid white;
+        border-radius: 8px;
+        display: block;
+      }
+
+      
+      .span-two {
+        grid-column: span 2;
+      }
+
+      .span-two img {
+        height: 200px; 
+      }
+
+      
+      .featured-image-container {
+        position: relative;
+        width: 100%;
+        margin-top: 0;  
+        overflow: hidden;
+      }
+
+     
+      .gradient-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(to bottom, #1d5b8c, transparent);
+        z-index: 2;
+      }
+
+      .featured-img {
+        width: 100%;
+        display: block;
+        max-height: 500px;
+        object-fit: cover;
+      }
+
+      
+      .gallery-footer {
+        height: 50px;
+        background-color: #00aeef;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallery-page">
+      <section class="photo-grid-container">
+        <div class="photo-grid">
+          <div class="grid-item">
+            <img src="thumb1.jpg" alt="Students working" />
+          </div>
+          <div class="grid-item">
+            <img src="thumb2.jpg" alt="Group of boys" />
+          </div>
+          <div class="grid-item">
+            <img src="thumb3.jpg" alt="Girls at desk" />
+          </div>
+
+          <div class="grid-item">
+            <img src="thumb4.jpg" alt="Teachers and students" />
+          </div>
+          <div class="grid-item">
+            <img src="thumb5.jpg" alt="Large student group" />
+          </div>
+          <div class="grid-item">
+            <img src="thumb6.jpg" alt="Classroom view" />
+          </div>
+
+          <div class="grid-item span-two">
+            <img src="thumb7.jpg" alt="Group outdoor photo" />
+          </div>
+          <div class="grid-item">
+            <img src="thumb8.jpg" alt="Teacher at blackboard" />
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-image-container">
+        <div class="gradient-overlay"></div>
+        <img
+          src="https://i.pinimg.com/1200x/10/f7/0e/10f70e7ec1ce02eec62c28068d04255c.jpg"
+          alt="Students working on electronics"
+          class="featured-img"
+        />
+      </section>
+
+      <div class="gallery-footer"></div>
+    </div>
+  </body>
+</html>

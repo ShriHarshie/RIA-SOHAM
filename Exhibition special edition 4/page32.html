@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 32</title>
+    <style>
+      body {
+        background-color: #ebf5ff;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 40px 20px;
+        color: #333;
+      }
+
+      .timeline-container {
+        max-width: 700px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      h1 {
+        color: #00aeef;
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+      }
+
+      .timeline-container::before {
+        content: "";
+        position: absolute;
+        left: 50px;
+        top: 100px;
+        bottom: 0;
+        width: 2px;
+        border-left: 3px dashed #7b8a97;
+        z-index: 1;
+      }
+
+      .milestone {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 40px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .year-circle {
+        background-color: #2c3e50;
+        color: white;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        position: relative;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .year-circle::after {
+        content: "";
+        position: absolute;
+        right: -15px;
+        top: 50%;
+        transform: translateY(-50%);
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+        border-left: 15px solid #00aeef;
+      }
+
+      .content {
+        margin-left: 40px;
+        padding-top: 10px;
+      }
+
+      .content ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .content li {
+        position: relative;
+        padding-left: 15px;
+        margin-bottom: 8px;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .content li::before {
+        content: "•";
+        color: #7b8a97;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+      }
+
+      .separator {
+        border: 0;
+        border-top: 1px dashed #7b8a97;
+        margin: 30px 0 30px 140px;
+        width: 80%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="timeline-container">
+      <h1>Our Journey</h1>
+
+      <div class="milestone">
+        <div class="year-circle">2018-19</div>
+        <div class="content">
+          <ul>
+            <li>
+              Trained just 20 students for the first time on a pilot basis.
+            </li>
+            <li>
+              Models developed were used in a science day exhibition in a
+              school.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="separator" />
+
+      <div class="milestone">
+        <div class="year-circle">2019-20</div>
+        <div class="content">
+          <ul>
+            <li>
+              The program launched in 10 schools in Hyderabad. 300 students got
+              trained.
+            </li>
+            <li>Introduced a full-fledged curriculum with a book launch.</li>
+            <li>
+              Received our first-ever generous corporate support from Colosseum
+              group.
+            </li>
+            <li>Our first-ever exhibition was organized for five schools.</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="separator" />
+
+      <div class="milestone">
+        <div class="year-circle">2020-21</div>
+        <div class="content">
+          <ul>
+            <li>Introduced program in 2 orphanages.</li>
+            <li>Relative lull in program due to COVID pandemic.</li>
+            <li>60 students trained.</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="separator" />
+
+      <div class="milestone">
+        <div class="year-circle">2021-22</div>
+        <div class="content">
+          <ul>
+            <li>Launched a newly redesigned Robotics in Academics program.</li>
+            <li>
+              Support from CSR Companies started. Synchrony is the first company
+              to support. NCC Limited and SNP Technologies joined.
+            </li>
+            <li>
+              Started collaborating with colleges. KMICS is the first college.
+            </li>
+            <li>Program launched in 27 schools. Trained 3,221 students.</li>
+            <li>ria.sohamacademy.org website launched.</li>
+            <li>
+              Our 1st ever Annual Robotics Exhibition was launched. 27 schools
+              participated.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="separator" />
+
+      <div class="milestone">
+        <div class="year-circle">2022-23</div>
+        <div class="content">
+          <ul>
+            <li>
+              Program expanded to Siddipet and Bhuvanagiri-Yadadri districts.
+            </li>
+            <li>
+              Program launched in another 81 schools. Trained 10,469 students.
+            </li>
+            <li>Collaborating colleges expanded to 9.</li>
+            <li>
+              Started establishing Robotics labs in schools and
+              colleges.Established two labs.
+            </li>
+            <li>
+              NTT DATA and Kriti Social Initiatives started supporting our
+              program.
+            </li>
+            <li>
+              Multiple partnering institutions emerged in multiple districts.
+            </li>
+            <li>
+              Introduced Innovation Challenges and launched Online Robotics Club
+              sessions.
+            </li>
+            <li>
+              Our 2nd Annual Robotics Exhibition attracted 79 schools and 2
+              colleges.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

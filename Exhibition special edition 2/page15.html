@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page 15 - Photo Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .page15 {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: #162453;
+      
+    }
+
+    .page15 .gallery2 {
+      padding: 50px 50px;
+    }
+
+    .page15 .yellow {
+      background-color: yellow;
+      height: 20px;
+    }
+
+    .gallery2 {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      padding: 5px;
+    }
+
+    .grid-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 6px;
+    }
+
+    .page15-item1 {
+      grid-column: span 6;
+    }
+
+    .page15-item2,
+    .page15-item3 {
+      grid-column: span 3;
+    }
+
+    .page15-item4,
+    .page15-item5 {
+      grid-column: span 3;
+    }
+
+    .page15-item6 {
+      grid-column: span 6;
+    }
+  </style>
+</head>
+<body>
+  <div class="page15">
+    <div class="gallery2">
+      <div class="grid-item page15-item1">
+        <img src="" alt="Large Group Photo1" />
+      </div>
+      <div class="grid-item page15-item2">
+        <img src="" alt="Small Group Photo1" />
+      </div>
+      <div class="grid-item page15-item3">
+        <img src="" alt="Small Group Photo2" />
+      </div>
+      <div class="grid-item page15-item4">
+        <img src="" alt="Small Group Photo3" />
+      </div>
+      <div class="grid-item page15-item5">
+        <img src="" alt="Small Group Photo4" />
+      </div>
+      <div class="grid-item page15-item6">
+        <img src="" alt="Large Group Photo2" />
+      </div>
+    </div>
+    <div class="yellow"></div>
+  </div>
+</body>
+</html>

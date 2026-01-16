@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page 33</title>
+    <style>
+      body {
+        background-color: #ebf5ff;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 40px 20px;
+        color: #333;
+      }
+
+      .timeline-container {
+        max-width: 700px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .timeline-container::before {
+        content: "";
+        position: absolute;
+        left: 50px;
+        top: 100px;
+        bottom: 0;
+        width: 2px;
+        border-left: 3px dashed #7b8a97;
+        z-index: 1;
+      }
+
+      .milestone {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 40px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .year-circle {
+        background-color: #2c3e50;
+        color: white;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        position: relative;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .year-circle::after {
+        content: "";
+        position: absolute;
+        right: -15px;
+        top: 50%;
+        transform: translateY(-50%);
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+        border-left: 15px solid #00aeef;
+      }
+
+      .content {
+        margin-left: 40px;
+        padding-top: 10px;
+      }
+
+      .content ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .content li {
+        position: relative;
+        padding-left: 15px;
+        margin-bottom: 8px;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .content li::before {
+        content: "•";
+        color: #7b8a97;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+      }
+
+      .separator {
+        border: 0;
+        border-top: 1px dashed #7b8a97;
+        margin: 30px 0 30px 140px;
+        width: 80%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="timeline-container">
+      <div class="milestone">
+        <div class="year-circle">2023-24</div>
+        <div class="content">
+          <ul>
+            <li>
+              The program expanded to Mahabubnagar, Khammam, Karimnagar,
+              Suryapet and Nalgonda Districts
+            </li>
+            <li>Established labs in 3 districts.</li>
+            <li>Collaborating colleges number expanded to 23.</li>
+            <li>
+              Synchrony, NTT DATA and NCC Limited continued their support. AMD
+              and L&T Technology Services started supporting us.
+            </li>
+            <li>
+              The program launched in another 109 schools. Trained 16,640
+              students taking the cumulative total to 30,622
+            </li>
+            <li>Presence in 14 Telangana districts.</li>
+            <li>
+              Launched Innovation Melas and started organizing hackathons.
+            </li>
+            <li>Participated in First Tech Challenge</li>
+            <li>
+              The 3rd Annual Robotics Exhibition attracted over 150 schools.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="separator" />
+
+      <div class="milestone">
+        <div class="year-circle">2024-25</div>
+        <div class="content">
+          <ul>
+            <li>
+              Our program expanded to Sangareddy, Jangaon, Nagarkurnool,
+              Hanumakonda, Mulugu, Narayanpet, Jogulamba Gadwal and Rajanna
+              Sircilla districts in Telangana.
+            </li>
+            <li>
+              We reached new milestones in our Pan-India expansion by bringing
+              robotics education to five schools each in Maharashtra (Pune),
+              Jharkhand (Palamu), and Karnataka (Bengaluru).
+            </li>
+            <li>
+              Established two new robotics labs in diferent districts,
+              strengthening hands-on learning.
+            </li>
+            <li>
+              Synchrony, NTT DATA, AMD, NCC Limited, L&T Technology Services,
+              Schrodinger and Gainsight continued their invaluable support this
+              year.
+            </li>
+            <li>
+              Launched in 173 more schools, trained 30,829+ students, raising
+              the total count to 61,585+ students empowered.
+            </li>
+            <li>
+              Our network of collaborating colleges grew to 38, expanding the
+              reach of robotics education.
+            </li>
+            <li>We are now active in 23 districts across Telangana.</li>
+            <li>
+              Over 3,855+ student-led innovations have emerged from our program
+            </li>
+            <li>
+              Marked a major milestone by winning the Judges Choice First
+              Runner-Up Award in the First Tech Challenge India Championship,
+              Pune.
+            </li>
+            <li>
+              The 4 Annual Robotics Exhibition brought together 219+ schools,
+              celebrating creativity and innovation.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
